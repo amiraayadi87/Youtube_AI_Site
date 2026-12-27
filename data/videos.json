@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:44:33.793Z",
+  "updated": "2026-12-27T05:57:06.490Z",
   "maxAgeDays": 14,
   "videos": [
     {
@@ -62,12 +62,12 @@
       "channelHandle": "samwitteveenai",
       "favorite": false,
       "published": "2026-12-18T14:00:06+00:00",
-      "views": 101209,
-      "likes": 1683,
+      "views": 101454,
+      "likes": 1688,
       "description": "Can you train AI agents to actually work as a team? In this video, I look at SmolSwarm-9B from Hugging Face, a small open model trained on its own best team runs, where 4 trained agents beat 16 untrained ones while using about a fifth of the tokens. \n\n#nvidiaai  #DellProPrecision",
       "score": 76,
       "outperforming": true,
-      "relPerf": 2.2,
+      "relPerf": 2.19,
       "why": ""
     },
     {
@@ -96,12 +96,12 @@
       "channelHandle": "nateherk",
       "favorite": false,
       "published": "2026-12-24T19:12:39+00:00",
-      "views": 107598,
-      "likes": 788,
+      "views": 115446,
+      "likes": 843,
       "description": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=opus-56-ski&sl=yt_opus-56-ski\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el",
-      "score": 68,
+      "score": 67,
       "outperforming": true,
-      "relPerf": 1.69,
+      "relPerf": 1.63,
       "why": ""
     },
     {
@@ -122,23 +122,6 @@
       "why": ""
     },
     {
-      "id": "79WJ0YNDY6E",
-      "title": "Stop Building Claude Skills. Run Skill Loops Instead.",
-      "url": "https://www.youtube.com/watch?v=79WJ0YNDY6E",
-      "thumbnail": "https://i.ytimg.com/vi/79WJ0YNDY6E/mqdefault.jpg",
-      "channel": "Nate Herk",
-      "channelHandle": "nateherk",
-      "favorite": false,
-      "published": "2026-12-23T20:58:18+00:00",
-      "views": 76124,
-      "likes": 989,
-      "description": "FREE Skill Loop skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=e2f9e894d2254400984e45b145ddfdad&el=skill-loop&hcategory=youtube-videos&utm_campaign=free-group\nFREE Discovery Call Cheat Sheet: https://app.aiautomationsociety.ai/optin/discovery-call-cheat-",
-      "score": 64,
-      "outperforming": false,
-      "relPerf": 1.01,
-      "why": ""
-    },
-    {
       "id": "UWYktifEeEc",
       "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
       "url": "https://www.youtube.com/watch?v=UWYktifEeEc",
@@ -153,6 +136,23 @@
       "score": 64,
       "outperforming": false,
       "relPerf": 0.9,
+      "why": ""
+    },
+    {
+      "id": "79WJ0YNDY6E",
+      "title": "Stop Building Claude Skills. Run Skill Loops Instead.",
+      "url": "https://www.youtube.com/watch?v=79WJ0YNDY6E",
+      "thumbnail": "https://i.ytimg.com/vi/79WJ0YNDY6E/mqdefault.jpg",
+      "channel": "Nate Herk",
+      "channelHandle": "nateherk",
+      "favorite": false,
+      "published": "2026-12-23T20:58:18+00:00",
+      "views": 77662,
+      "likes": 1001,
+      "description": "FREE Skill Loop skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=e2f9e894d2254400984e45b145ddfdad&el=skill-loop&hcategory=youtube-videos&utm_campaign=free-group\nFREE Discovery Call Cheat Sheet: https://app.aiautomationsociety.ai/optin/discovery-call-cheat-",
+      "score": 62,
+      "outperforming": false,
+      "relPerf": 0.93,
       "why": ""
     },
     {
@@ -402,7 +402,7 @@
       "channelHandle": "samwitteveenai",
       "favorite": false,
       "published": "2026-12-17T14:00:20+00:00",
-      "views": 22602,
+      "views": 22639,
       "likes": 282,
       "description": "Can four cheap AI agents beat one that thinks really hard? In this video, I look at Perplexity Hydra 1 Flash, a new open model trained to work as a team, and test it against a single Hydra agent, GLM-5.3-Flash and Qwen3.8-27B running locally.\n\nBlog: https://www.perplexity.ai/hub/",
       "score": 37,
@@ -453,7 +453,7 @@
       "channelHandle": "IndyDevDan",
       "favorite": false,
       "published": "2026-12-14T14:00:19+00:00",
-      "views": 21406,
+      "views": 21437,
       "likes": 312,
       "description": "Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won't tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately.\n\n🔥 Attackers are already harve",
       "score": 34,
