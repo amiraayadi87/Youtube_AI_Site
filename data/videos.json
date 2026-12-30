@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:15:12.724Z",
+  "updated": "2026-12-30T06:44:56.111Z",
   "maxAgeDays": 14,
   "videos": [
     {
@@ -476,23 +476,6 @@
       "score": 33,
       "outperforming": false,
       "relPerf": 0.51,
-      "why": ""
-    },
-    {
-      "id": "doT2Ngir3KA",
-      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
-      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
-      "thumbnail": "https://i.ytimg.com/vi/doT2Ngir3KA/mqdefault.jpg",
-      "channel": "Cole Medin",
-      "channelHandle": "ColeMedin",
-      "favorite": false,
-      "published": "2026-12-15T22:23:26+00:00",
-      "views": 10314,
-      "likes": 64,
-      "description": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.\n\n(Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face b",
-      "score": 30,
-      "outperforming": false,
-      "relPerf": 0.59,
       "why": ""
     },
     {
