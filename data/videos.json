@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:14:29.649Z",
+  "updated": "2026-12-31T06:43:20.450Z",
   "maxAgeDays": 14,
   "videos": [
     {
@@ -408,23 +408,6 @@
       "score": 34,
       "outperforming": false,
       "relPerf": 1.12,
-      "why": ""
-    },
-    {
-      "id": "PZLC3WKuvK8",
-      "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
-      "url": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
-      "thumbnail": "https://i.ytimg.com/vi/PZLC3WKuvK8/mqdefault.jpg",
-      "channel": "Cole Medin",
-      "channelHandle": "ColeMedin",
-      "favorite": false,
-      "published": "2026-12-17T01:00:10+00:00",
-      "views": 8937,
-      "likes": 83,
-      "description": "Get started with Eney: https://bit.ly/Eney_ColeMedin3\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nIf coding agents are so po",
-      "score": 32,
-      "outperforming": false,
-      "relPerf": 0.51,
       "why": ""
     }
   ]
